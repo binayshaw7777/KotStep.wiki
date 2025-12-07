@@ -394,7 +394,8 @@ KotStep allows you to add steps to the stepper component using different methods
         title = "1",
         onClick = {
             // Do something
-        }
+        },
+        isCollapsible = true
     )
     ```
 
@@ -411,7 +412,8 @@ KotStep allows you to add steps to the stepper component using different methods
             Box() {
                 Text("Hello world.")
             }
-        }
+        },
+        isCollapsible = true
     )
     ```
 
@@ -420,6 +422,7 @@ KotStep allows you to add steps to the stepper component using different methods
     | `title`     | `String`          | -             | The title of the step (must not be blank). |
     | `onClick`   | `() -> Unit`     | `{}`          | Callback invoked when the step is clicked. |
     | `onDone`    | `() -> Unit`     | `{}`          | Callback invoked when the step is completed. |
+    | `isCollapsible`     | `Boolean` | `false`     | Set true to allow the progress to collapse on click. |
     | `label`     | `@Composable () -> Unit` | `{}`     | Composable content for the step's label. |
 
 <br>
@@ -427,12 +430,13 @@ KotStep allows you to add steps to the stepper component using different methods
 - #### Step with Image Vector Icon
   Adds a step using an `ImageVector` icon.
 
-    ```koTlin
+    ```kotlin
     step(
         icon = Icons.Default.Star,
         onClick = {
             // Do something
-        }
+        },
+        isCollapsible = true
     )
     ```
     
@@ -449,7 +453,8 @@ KotStep allows you to add steps to the stepper component using different methods
             Box() {
                 Text("Hello world.")
             }
-        }
+        },
+        isCollapsible = true
     )
     ```
 
@@ -458,6 +463,7 @@ KotStep allows you to add steps to the stepper component using different methods
     | `icon`      | `ImageVector`     | -             | The image vector icon for the step.  |
     | `onClick`   | `() -> Unit`     | `{}`          | Callback invoked when the step is clicked. |
     | `onDone`    | `() -> Unit`     | `{}`          | Callback invoked when the step is completed. |
+    | `isCollapsible`     | `Boolean` | `false`     | Set true to allow the progress to collapse on click. |
     | `label`     | `@Composable () -> Unit` | `{}`     | Composable content for the step's label. |
 
 <br>
@@ -476,7 +482,8 @@ KotStep allows you to add steps to the stepper component using different methods
         },
         onClick = {
             // Do something
-        }
+        },
+        isCollapsible = true
     )
     ```
     
@@ -499,7 +506,8 @@ KotStep allows you to add steps to the stepper component using different methods
             Box() {
                 Text("Hello world.")
             }
-        }
+        },
+        isCollapsible = true
     )
     ```
 
@@ -508,6 +516,7 @@ KotStep allows you to add steps to the stepper component using different methods
     | `content`   | `@Composable () -> Unit` | `null`    | Composable content for the step.     |
     | `onClick`   | `() -> Unit`     | `{}`          | Callback invoked when the step is clicked. |
     | `onDone`    | `() -> Unit`     | `{}`          | Callback invoked when the step is completed. |
+    | `isCollapsible`     | `Boolean` | `false`     | Set true to allow the progress to collapse on click. |
     | `label`     | `@Composable () -> Unit` | `{}`     | Composable content for the step's label. |
 
 <br>
@@ -521,7 +530,8 @@ KotStep allows you to add steps to the stepper component using different methods
     step(
         onClick = {
             // Do something
-        }
+        },
+        isCollapsible = true
     )
     ```
 
@@ -537,7 +547,8 @@ KotStep allows you to add steps to the stepper component using different methods
             Box() {
                 Text("Hello world.")
             }
-        }
+        },
+        isCollapsible = true
     )
     ```
 
@@ -567,7 +578,8 @@ fun VerticalStepExample() {
                 Box() {
                     Text("Hello world.")
                 }
-            }
+            },
+            isCollapsible = true
         )
         step()
     }
@@ -577,7 +589,7 @@ fun VerticalStepExample() {
 - **Explanation**:
   - The first step uses a title ("1").
   - The second step uses a star icon from `Icons.Default.Star`.
-  - The third step uses a custom `Image` composable with a Kotlin logo with a label/supporting composable of Text "Hello World" wrapped inside Box layout.
+  - The third step uses a custom `Image` composable with a Kotlin logo with a label/supporting composable of Text "Hello World" wrapped inside Box layout. It is also collapsible in nature by setting `isCollapsible = true` in its param.
   - The forth one is the default step component.
   - `modifier` enables vertical scrolling, `currentStep` sets the initial step (0-based index as a float), and `style` applies custom styling via `getKotStepStyle()`.
 
@@ -617,7 +629,8 @@ fun VerticalStepExample() {
                 Box() {
                     Text("Hello world.")
                 }
-            }
+            },
+            isCollapsible = true
         )
         step()
     }
@@ -656,7 +669,8 @@ fun HorizontalStepExample() {
                 Box() {
                     Text("Hello world.")
                 }
-            }
+            },
+            isCollapsible = true
         )
         step()
     }
